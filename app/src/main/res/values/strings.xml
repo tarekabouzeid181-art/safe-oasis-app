@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Safe Oasis</string>
+    <string name="tagline">Your calm space for big feelings</string>
+    <string name="privacy_promise">Everything stays safely on your device. No accounts, no tracking, no ads.</string>
+    <string name="read_aloud">Read aloud</string>
+    <string name="stop_reading">Stop reading</string>
+    <string name="parent_hub">Parent Hub</string>
+    <string name="back">Back</string>
+    <string name="next_step">Next Step</string>
+    <string name="finish_island">Save &amp; Collect Card</string>
+    <string name="age_mode_4_7">Ages 4–7 · Explorers</string>
+    <string name="age_mode_8_12">Ages 8–12 · Navigators</string>
+    <string name="disclaimer_title">Educational Emotional-Literacy Tool</string>
+    <string name="disclaimer_body">Safe Oasis is a gentle educational guide for emotional awareness and co-play. It is not medical, psychological, or crisis treatment. If a child is in danger or hurting, always reach out to a trusted adult, pediatrician, counselor, or local emergency helpline.</string>
+</resources>
